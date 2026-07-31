@@ -1,0 +1,19 @@
+[project]
+name = "comfyui-extra-samplers-plus"
+version = "0.1.0"
+description = "Additional custom samplers, sampling nodes, and CFG guiders for ComfyUI."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = [
+    "kornia",
+]
+
+[project.urls]
+Repository = "https://github.com/endman100/ComfyUI-Extra-Samplers-Plus"
+Documentation = "https://github.com/endman100/ComfyUI-Extra-Samplers-Plus#readme"
+"Bug Tracker" = "https://github.com/endman100/ComfyUI-Extra-Samplers-Plus/issues"
+
+[tool.comfy]
+PublisherId = "endman100"
+DisplayName = "Extra Samplers Plus"
